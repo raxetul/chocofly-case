@@ -1,0 +1,113 @@
+{
+ "_doc": "Hand-placed support layout (top-view PCB mm, x right, y to the back). Read by tools/manual_ribs.py. ribs: one entry per left rib; column = key column from the outer edge; front/back = rib ends; the right rib uses the same column on the right half. Rib bumpers: half Ø7 x 2 mm, one per key, straight edge parallel to the column and diode_gap mm from the key's diode, round side away from it ('D' seen from the bottom on both halves); along the column front_shift mm to the front of the diode centre, or as far to the front as the sockets allow. risers: no rib; half bumper beside the nearest key's diode, straight edge parallel to that key's column, diode_gap from the diode, round side away; the right riser is the exact mirror. full_posts: full Ø7 bumpers, mirrored; x = 0 gives one post split between the halves. side_pads: exact, under the PCB side notch. edge_pads [x, y, angle]: exact, at the snap clips, straight edge along the PCB edge, round side inward. wrist_locks: vertical dovetail channels in bosses (boss_w mm wide) on the outer front wall, at fractions of each half's slanted front edge (from the centre end), mirrored; the wrist rest slides down from above, locked in x/y. The battery bay rim runs through the 2 front full posts and the 4 central risers. skip_keys (1 = front key): keys without a bumper. A rib end pulled back from a snap clip gets an angled leg to the wall past the clip's flex beam. History: purple marks 2026-11-23; edge pads 2026-11-24; bumpers beside the diodes, green risers and purple full posts from the board photo 2026-11-24; 2 mm front shift, 1.5 mm diode gap, risers beside the diodes, wrist notches 2026-11-24. Column-5 front bumpers removed, bumpers 1 mm to the back (front_shift 0.9), rib legs to the back wall 2026-11-24. Wall slots replaced by closed dovetail-channel bosses; battery bay enlarged to the central supports 2026-11-24. Front clips moved 10 mm each toward the edge middle (36 % / 64 %), their edge pads moved with them; side clip added on each outer side edge 2026-11-24. Clip beams 4.1 mm longer on the tip side (smooth clip heads): back edge pads moved 0.25 / 4.25 mm along the edge to stay off the beams 2026-11-25. spines: horizontal (left-right) stiffening spines at PCB y, from the outer wall to inner_x (free end) or to the next wall, rib height, mirrored; wall ends pulled back from clip beams and wrist locks. Walls 2.4 mm, floor 2.0 mm, spines A (y 20) and B (y 95) for a stiffer PLA case 2026-11-25. Walls 2.0 mm (5 lines) instead of 2.4 mm 2026-11-25.",
+ "ribs": [
+  {
+   "name": "L:1",
+   "column": 1,
+   "front": [
+    -136.56,
+    35.76
+   ],
+   "back": [
+    -122.71,
+    115.85
+   ]
+  },
+  {
+   "name": "L:2",
+   "column": 3,
+   "front": [
+    -102.86,
+    28.78
+   ],
+   "back": [
+    -83.06,
+    115.06
+   ]
+  },
+  {
+   "name": "L:3",
+   "column": 5,
+   "front": [
+    -67.85,
+    28.16
+   ],
+   "back": [
+    -49.04,
+    100.9
+   ],
+   "skip_keys": [
+    1
+   ]
+  }
+ ],
+ "risers": [
+  [
+   -31.4,
+   73.5
+  ],
+  [
+   -37.5,
+   45.0
+  ]
+ ],
+ "side_pads": [
+  [
+   -150.5,
+   86.0
+  ]
+ ],
+ "edge_pads": [
+  [
+   -108.05,
+   110.81,
+   -90.0
+  ],
+  [
+   -28.58,
+   94.33,
+   -103.5
+  ],
+  [
+   -106.54,
+   17.44,
+   62.1
+  ],
+  [
+   -78.86,
+   2.79,
+   62.1
+  ]
+ ],
+ "diode_gap": 1.5,
+ "slot_overlap_max": 0.25,
+ "full_posts": [
+  [
+   -26.8,
+   32.2
+  ],
+  [
+   0.0,
+   4.6
+  ]
+ ],
+ "front_shift": 0.9,
+ "wrist_locks": {
+  "fractions": [
+   0.15,
+   0.85
+  ],
+  "boss_w": 14.0
+ },
+ "spines": [
+  {
+   "name": "A",
+   "y": 20.0,
+   "inner_x": -2.5
+  },
+  {
+   "name": "B",
+   "y": 95.0
+  }
+ ]
+}

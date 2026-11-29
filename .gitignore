@@ -1,0 +1,14 @@
+# Blender output and backups (rebuild with `make blend`)
+*.blend
+*.blend1
+
+# Slicer projects
+*.3mf
+
+# KiCad export (rebuild with `make showcase`)
+verify/real_pcb.glb
+
+# Caches
+.DS_Store
+.pytest_cache/
+__pycache__/

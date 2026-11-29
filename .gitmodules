@@ -1,0 +1,3 @@
+[submodule "vendor/chocofly"]
+	path = vendor/chocofly
+	url = https://github.com/vlkv/chocofly.git
