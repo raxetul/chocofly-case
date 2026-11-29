@@ -2,7 +2,7 @@
 
 **Case version: 3.0** · for the [Chocofly v3.0](https://github.com/vlkv/chocofly) PCB (304 × 133.5 mm)
 
-[Materials](#2-materials) · [Dependencies](#3-dependencies) · [Print](#4-print) · [Assembly](#5-assembly) · [Regenerate](#9-regenerate) · [TODO](TODO.md) · [Test plan](TEST_PLAN.md)
+[Materials](#2-materials) · [Dependencies](#3-dependencies) · [Print](#4-print) · [Assembly](#5-assembly) · [Regenerate](#9-regenerate) · [TODO](TODO.md) · [Test plan](TEST_PLAN.md) · [License](LICENSE)
 
 ## Contents
 
@@ -268,6 +268,7 @@ chocofly-case/
 ├─ tools/                        KiCad parser, layout planner, STL exporter, fetch script
 ├─ tests/                        60 unit + integration tests (pytest)
 ├─ vendor/chocofly/              PCB source, git submodule at v3.0
+├─ LICENSE                      MIT
 ├─ TEST_PLAN.md                  test list, method, pass criteria, physical tests
 └─ TODO.md                       open work
 ```
@@ -276,4 +277,5 @@ chocofly-case/
 
 ---
 
-Credits: Chocofly by Vitaly Volkov (MIT). Board data in `scad/chocofly_pcb_data.scad` is derived from it.
+License: [MIT](LICENSE), © 2026 Emrah URHAN.
+Credits: Chocofly by Vitaly Volkov (MIT). Board data in `scad/chocofly_pcb_data.scad` and `data/*.json` is derived from it.
