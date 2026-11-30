@@ -1,6 +1,7 @@
-# Test plan — Chocofly case v3.0
+[Home](../index.md) › Develop › Test plan
+[← Agentic workflow](agentic-workflow.md) · [↑ Docs home](../index.md) · [Contributing →](../../CONTRIBUTING.md)
 
-[← README](README.md) · [Assembly](README.md#5-assembly) · [Regenerate](README.md#9-regenerate) · [TODO](TODO.md)
+# Test plan — Chocofly case v3.0
 
 Scope: the parametric model (`scad/chocofly_case.scad`), its generated data, and the exported print parts.
 Automated tests run against the STL set of one tilt (`CHOCOFLY_TILT`); `make test` runs all exported tilts.
@@ -126,5 +127,8 @@ Other tilts are not exported with the current rib layout; their tests skip until
 | As slim as possible | UT-20 (front = stack-up minimum) |
 | Desk bumpers | UT-14, PT-03 |
 | Multiple print-outs | UT-15..UT-18, IT-01, IT-02, PT-03 |
+| Documentation: every relative Markdown link and `#anchor` resolves | `tools/check_links.py` (`make links`), run before every docs PR |
 
-[↑ README](README.md)
+---
+
+[← Agentic workflow](agentic-workflow.md) · [↑ Docs home](../index.md) · [Contributing →](../../CONTRIBUTING.md)

@@ -10,7 +10,7 @@ OPENSCAD  ?= $(or $(shell command -v openscad 2>/dev/null),/Applications/OpenSCA
 BLENDER   ?= $(or $(shell command -v blender 2>/dev/null),/Applications/Blender.app/Contents/MacOS/Blender)
 KICAD_CLI ?= $(or $(shell command -v kicad-cli 2>/dev/null),/Applications/KiCad/KiCad.app/Contents/MacOS/kicad-cli)
 
-.PHONY: all data ribs stl blend showcase test clean
+.PHONY: all data ribs stl blend showcase test links clean
 all: data stl test blend          ## full build for every tilt in TILTS
 
 $(PCB):
@@ -28,6 +28,9 @@ stl:                              ## stl/<t>deg/: print parts + reference meshes
 
 test:                             ## unit + integration tests on stl/<t>deg/
 	@for t in $(TILTS); do echo "== tilt $$t"; CHOCOFLY_TILT=$$t $(PYTHON) -m pytest -q -p no:warnings tests || exit 1; done
+
+links:                            ## check relative links and #anchors in every *.md
+	$(PYTHON) tools/check_links.py
 
 showcase: $(PCB)                  ## real PCB for Blender: verify/real_pcb.glb + data/pcb_showcase.json
 	mkdir -p verify
